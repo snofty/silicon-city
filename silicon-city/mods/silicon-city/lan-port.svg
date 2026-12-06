@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 11" fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- RJ45 jack: the shell with the latch notch cut into its top edge. -->
+  <path d="M2 2 H9 V0.8 H17 V2 H24 V9.2 H2 Z" stroke-width="1.2"/>
+  <path d="M6 4.4 v2.6 M9 4.4 v2.6 M12 4.4 v2.6 M15 4.4 v2.6 M18 4.4 v2.6" stroke-width="0.8"/>
+</svg>

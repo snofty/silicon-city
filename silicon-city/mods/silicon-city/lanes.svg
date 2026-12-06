@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 44" fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.7">
+  <!-- PCIe x16 lane bundle: nine pairs escaping the socket's south edge as
+       vertical drops — one per gold pad on the package's bottom row, at the
+       pads' own 4.5 pitch — each turning 90 degrees at its own depth and
+       running out under the M.2 socket to the slot rail. The deepest run
+       turns down again at the rail so the bundle visibly lands on the slot
+       bus below instead of ending in mid-board. Orthogonal escape routing,
+       like the pin field on a real socket. Authored as an asset because
+       gpui-kit cannot rotate a div (§3.2). -->
+  <path d="M2    0.5 V9    H352"/>
+  <path d="M6.5  0.5 V12   H352"/>
+  <path d="M11   0.5 V15   H352"/>
+  <path d="M15.5 0.5 V18   H352"/>
+  <path d="M20   0.5 V21   H352"/>
+  <path d="M24.5 0.5 V24   H352"/>
+  <path d="M29   0.5 V27   H352"/>
+  <path d="M33.5 0.5 V30   H352"/>
+  <path d="M38   0.5 V33   H350 V42"/>
+</svg>

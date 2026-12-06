@@ -1,0 +1,5 @@
+.DS_Store
+backups/
+
+# Design-iteration screenshots kept locally, not published
+/*.png

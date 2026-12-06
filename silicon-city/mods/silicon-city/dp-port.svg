@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 11" fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- DisplayPort receptacle: the asymmetric D-shell with one keyed corner,
+       and the two contact rows inside. This is the board end of the cable
+       the bench monitor's chin labels DP-1. -->
+  <path d="M1.5 2 H21 L24 5 V9 H1.5 Z" stroke-width="1.2"/>
+  <path d="M4 4.6 h16" stroke-width="0.9"/>
+  <path d="M4 6.8 h16" stroke-width="0.9"/>
+</svg>

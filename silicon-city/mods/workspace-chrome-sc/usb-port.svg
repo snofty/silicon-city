@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- shell: the chassis cut-out the plug enters -->
+  <rect x="1.8" y="3" width="16" height="10" rx="1.6" stroke-width="1.4"/>
+  <!-- tongue: the plastic bar in the lower half of the opening -->
+  <path d="M4.4 10.2 h11.2" stroke-width="1.7"/>
+  <!-- the four contacts above the tongue -->
+  <path d="M6.6 7.4 v1.6 M9.5 7.4 v1.6 M12.4 7.4 v1.6 M15.3 7.4 v1.6" stroke-width="1"/>
+</svg>

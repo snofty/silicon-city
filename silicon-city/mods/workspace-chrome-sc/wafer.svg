@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- wafer edge, with the orientation flat drawn heavier as it reads on a real wafer -->
+  <path d="M6.28 20.2 A10 10 0 1 1 17.72 20.2" stroke-width="1.3"/>
+  <path d="M6.28 20.2 L17.72 20.2" stroke-width="1.8"/>
+  <!-- die grid: whole dies only, wide streets, so it still reads at 20px -->
+  <g stroke-width="1.1">
+    <rect x="8.9" y="8.9" width="5.2" height="5.2"/>
+    <rect x="8.9" y="3.1" width="5.2" height="5.2"/>
+    <rect x="8.9" y="14.7" width="5.2" height="5.2"/>
+    <rect x="3.1" y="8.9" width="5.2" height="5.2"/>
+    <rect x="14.7" y="8.9" width="5.2" height="5.2"/>
+  </g>
+</svg>

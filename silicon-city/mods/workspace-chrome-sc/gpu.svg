@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 46" fill="none">
+  <!-- card body: gunmetal shroud -->
+  <rect x="1" y="1" width="246" height="44" rx="6" fill="#1a1f28" stroke="#454d59" stroke-width="1.2"/>
+  <path d="M7 2.5 H241" stroke="#39424e" stroke-width="1"/>
+  <!-- PCIe bracket with three slot openings -->
+  <rect x="4" y="5" width="7" height="36" rx="1" fill="#8b929c"/>
+  <rect x="5" y="8" width="5" height="8" rx="1" fill="#20242b"/>
+  <rect x="5" y="19" width="5" height="8" rx="1" fill="#20242b"/>
+  <rect x="5" y="30" width="5" height="8" rx="1" fill="#20242b"/>
+  <!-- X frame, converging on the fan hub -->
+  <path d="M15 4 L206 23 M15 42 L206 23 M243 4 L206 23 M243 42 L206 23" stroke="#525b68" stroke-width="4"/>
+  <path d="M15 4 L206 23 M15 42 L206 23 M243 4 L206 23 M243 42 L206 23" stroke="#6b7684" stroke-width="1.2"/>
+  <!-- fan well ring -->
+  <circle cx="206" cy="23" r="17.5" fill="#0e1219" stroke="#454d59" stroke-width="1.2"/>
+</svg>

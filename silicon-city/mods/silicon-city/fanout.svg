@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 56" fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.9">
+  <!-- Memory channel fan-out: the length-matched serpentine traces that run
+       from the CPU socket's memory pins to the DIMM slot contacts. The
+       accordion is what makes real DDR routing recognisable. -->
+  <path d="M0 8  H5 l1.4 -2.4 l1.4 4.8 l1.4 -4.8 l1.4 4.8 l1.4 -2.4 H22"/>
+  <path d="M0 16 H5 l1.4 2.4 l1.4 -4.8 l1.4 4.8 l1.4 -4.8 l1.4 2.4 H22"/>
+  <path d="M0 24 H5 l1.4 -2.4 l1.4 4.8 l1.4 -4.8 l1.4 4.8 l1.4 -2.4 H22"/>
+  <path d="M0 32 H5 l1.4 2.4 l1.4 -4.8 l1.4 4.8 l1.4 -4.8 l1.4 2.4 H22"/>
+  <path d="M0 40 H5 l1.4 -2.4 l1.4 4.8 l1.4 -4.8 l1.4 4.8 l1.4 -2.4 H22"/>
+  <path d="M0 48 H5 l1.4 2.4 l1.4 -4.8 l1.4 4.8 l1.4 -4.8 l1.4 2.4 H22"/>
+</svg>

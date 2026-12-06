@@ -1,0 +1,5 @@
+{
+  "layout:silicon-city": {
+    "ctrl-shift-i": "layout.toggle:silicon-city"
+  }
+}
