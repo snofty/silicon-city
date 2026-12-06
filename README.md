@@ -2,6 +2,9 @@
 
 Custom layouts and mods for [Herdr](https://herdr.dev) — the desktop app for terminals and coding agents.
 
+<img width="1914" height="969" alt="image" src="https://github.com/user-attachments/assets/8a8f2c7d-7a97-4448-a685-d1b69d0fcc49" />
+
+
 ## Layouts
 
 | Layout | What it is |
